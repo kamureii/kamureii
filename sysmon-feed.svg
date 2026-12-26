@@ -6,7 +6,7 @@
   </style>
 
   <text x="0" y="20" fill="#F3F5F9" font-size="17" letter-spacing="-0.2" class="disp">Activity stream</text>
-  <text x="880" y="20" text-anchor="end" fill="#60A5FA" font-size="11" class="mono">Sysmon EventID 11 · sensor online</text>
+  <text x="880" y="20" text-anchor="end" fill="#788092" font-size="11" class="mono">Sysmon EventID 11 · standby</text>
 
   <rect x="0.5" y="32.5" width="879" height="71" fill="#13161E" stroke="rgba(255,255,255,0.16)" stroke-width="1" />
   <rect x="1" y="33" width="878" height="33" fill="#1B1F2B" />
